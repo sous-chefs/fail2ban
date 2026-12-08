@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Standardise files with files in sous-chefs/repo-management
 Standardise files with files in sous-chefs/repo-management
 
+## [8.0.1](https://github.com/sous-chefs/fail2ban/compare/v8.0.0...v8.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([6b3f433](https://github.com/sous-chefs/fail2ban/commit/6b3f4338dec3ee579880de49b7cfd3daca14ad6c))
+
 ## [8.0.0](https://github.com/sous-chefs/fail2ban/compare/v7.1.2...v8.0.0) (2026-04-25)
 
 
